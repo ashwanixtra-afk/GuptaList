@@ -1,5 +1,42 @@
 [
   {
+    "title": "Melbourne Mates",
+    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Melbourne-_1796063257.jpg",
+    "year": "2026",
+    "episodes": [
+      {
+        "title": "Episode 1",
+        "videoUrl": "https://cdn.justfingram.com/acf226e166f461ac84b204fa93d95a1d.mp4?stream=true&t=f0aee84059942a2c",
+        "imageUrl": "https://cdn.justfingram.com/253078525a.jpg?stream=true"
+      },
+      {
+        "title": "Episode 2",
+        "videoUrl": "https://cdn.justfingram.com/8cfde74c6d30423b269e14fb3b33f625.mp4?stream=true&t=3b32c89522f83480",
+        "imageUrl": "https://cdn.justfingram.com/b260e62ae0.jpg?stream=true"
+      },
+      {
+        "title": "Episode 3",
+        "videoUrl": "https://cdn.justfingram.com/0095c0fa7eedae3120fecf6bfbea4b27.mp4?stream=true&t=e3cc319a2027a1b4",
+        "imageUrl": "https://cdn.justfingram.com/0bdda7015e.jpg?stream=true"
+      },
+      {
+        "title": "Episode 4",
+        "videoUrl": "https://cdn.justfingram.com/b181d3f225f6c3b961d8d6ebd82251f9.mp4?stream=true&t=36c7bbfabe72f6c2",
+        "imageUrl": "https://cdn.justfingram.com/22132c53ed.jpg?stream=true"
+      },
+      {
+        "title": "Episode 5",
+        "videoUrl": "https://cdn.justfingram.com/7acc7e8b0bc54c96f34749f42df825ee.mp4?stream=true&t=8a8f1d439330bc25",
+        "imageUrl": "https://cdn.justfingram.com/cf8231493a.jpg?stream=true"
+      },
+      {
+        "title": "Episode 6",
+        "videoUrl": "https://cdn.justfingram.com/3e903e7c41085ee5b8fa28b54daf2a69.mp4?stream=true&t=3e577832a4c375ac",
+        "imageUrl": "https://cdn.justfingram.com/9bbd3f3751.jpg?stream=true"
+      }
+    ]
+  },
+  {
     "title": "Bhedh Sach Ki Keemat",
     "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Bhedh-Sach_1795801257.jpg",
     "year": "2026",
@@ -447,48 +484,6 @@
     ]
   },
   {
-    "title": "Hostel Haadsa",
-    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Hostel-Haa_1793290869.jpg",
-    "year": "2026",
-    "episodes": [
-      {
-        "title": "Episode 1",
-        "videoUrl": "https://cdn.justfingram.com/5ad530f1e94ce39e304ddc0c4e78fbb7.mp4?stream=true&t=a3318c0825cc7d9a",
-        "imageUrl": "https://cdn.justfingram.com/4d71a71994.jpg?stream=true"
-      },
-      {
-        "title": "Episode 2",
-        "videoUrl": "https://cdn.justfingram.com/a287fd01bcf5d29ddbcb2e732ee70587.mp4?stream=true&t=3c7f8cbbb238ac44",
-        "imageUrl": "https://cdn.justfingram.com/9565dbb154.jpg?stream=true"
-      },
-      {
-        "title": "Episode 3",
-        "videoUrl": "https://cdn.justfingram.com/b254b03112846f081fc07ff2043893e9.mp4?stream=true&t=6a5a673c700edc68",
-        "imageUrl": "https://cdn.justfingram.com/60313d3db7.jpg?stream=true"
-      },
-      {
-        "title": "Episode 4",
-        "videoUrl": "https://cdn.justfingram.com/81b193bfcf52c5fbe5ed7dc9a3ce787f.mp4?stream=true&t=7a7729f51d516ce8",
-        "imageUrl": "https://cdn.justfingram.com/741209f57a.jpg?stream=true"
-      },
-      {
-        "title": "Episode 5",
-        "videoUrl": "https://cdn.justfingram.com/128474a9da8e3b928bb747e63ecbe189.mp4?stream=true&t=3207c191595904b7",
-        "imageUrl": "https://cdn.justfingram.com/4de15c35be.jpg?stream=true"
-      },
-      {
-        "title": "Episode 6",
-        "videoUrl": "https://cdn.justfingram.com/a0fdda82137c2786d46f6ac9592b7d30.mp4?stream=true&t=b3abae952b821517",
-        "imageUrl": "https://cdn.justfingram.com/05e9743cec.jpg?stream=true"
-      },
-      {
-        "title": "Episode 7",
-        "videoUrl": "https://cdn.justfingram.com/9f3b5709c13325852af65d6c8af5f43e.mp4?stream=true&t=896616ec00b66fe1",
-        "imageUrl": "https://cdn.justfingram.com/040e4e559e.jpg?stream=true"
-      }
-    ]
-  },
-  {
     "title": "Indian Game Show Season 2",
     "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Indian-Gam_1787588955.jpg",
     "year": "2026",
@@ -733,6 +728,60 @@
     ]
   },
   {
+    "title": "ZEE Kutumba Awards 2026",
+    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_ZEE-Kutumb_1774197824.jpg",
+    "year": "2026",
+    "episodes": [
+      {
+        "title": "Full Event",
+        "videoUrl": "https://s2.videoapne.to/hls/,bdohx66i7bboxuzvta2p4dimtvdxmht5whvwsb25owoppe2xgjlulwzmxypq,.urlset/master.m3u8",
+        "imageUrl": "https://s2.videoapne.to/i/01/00024/pms6c185i1wu.jpg"
+      }
+    ]
+  },
+  {
+    "title": "Hostel Haadsa",
+    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Hostel-Haa_1793290869.jpg",
+    "year": "2026",
+    "episodes": [
+      {
+        "title": "Episode 1",
+        "videoUrl": "https://cdn.justfingram.com/5ad530f1e94ce39e304ddc0c4e78fbb7.mp4?stream=true&t=a3318c0825cc7d9a",
+        "imageUrl": "https://cdn.justfingram.com/4d71a71994.jpg?stream=true"
+      },
+      {
+        "title": "Episode 2",
+        "videoUrl": "https://cdn.justfingram.com/a287fd01bcf5d29ddbcb2e732ee70587.mp4?stream=true&t=3c7f8cbbb238ac44",
+        "imageUrl": "https://cdn.justfingram.com/9565dbb154.jpg?stream=true"
+      },
+      {
+        "title": "Episode 3",
+        "videoUrl": "https://cdn.justfingram.com/b254b03112846f081fc07ff2043893e9.mp4?stream=true&t=6a5a673c700edc68",
+        "imageUrl": "https://cdn.justfingram.com/60313d3db7.jpg?stream=true"
+      },
+      {
+        "title": "Episode 4",
+        "videoUrl": "https://cdn.justfingram.com/81b193bfcf52c5fbe5ed7dc9a3ce787f.mp4?stream=true&t=7a7729f51d516ce8",
+        "imageUrl": "https://cdn.justfingram.com/741209f57a.jpg?stream=true"
+      },
+      {
+        "title": "Episode 5",
+        "videoUrl": "https://cdn.justfingram.com/128474a9da8e3b928bb747e63ecbe189.mp4?stream=true&t=3207c191595904b7",
+        "imageUrl": "https://cdn.justfingram.com/4de15c35be.jpg?stream=true"
+      },
+      {
+        "title": "Episode 6",
+        "videoUrl": "https://cdn.justfingram.com/a0fdda82137c2786d46f6ac9592b7d30.mp4?stream=true&t=b3abae952b821517",
+        "imageUrl": "https://cdn.justfingram.com/05e9743cec.jpg?stream=true"
+      },
+      {
+        "title": "Episode 7",
+        "videoUrl": "https://cdn.justfingram.com/9f3b5709c13325852af65d6c8af5f43e.mp4?stream=true&t=896616ec00b66fe1",
+        "imageUrl": "https://cdn.justfingram.com/040e4e559e.jpg?stream=true"
+      }
+    ]
+  },
+  {
     "title": "Koffee With Karan Season 9",
     "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Koffee-Wit_1791896980.jpg",
     "year": "2026",
@@ -771,18 +820,6 @@
         "title": "Episode 7",
         "videoUrl": "https://cdn.justfingram.com/97ce5e68a413d023c608dc3ee4f13bcd.mp4?stream=true&t=8a7ce3cfee4cf1cb",
         "imageUrl": "https://cdn.justfingram.com/72cf014e69.jpg?stream=true"
-      }
-    ]
-  },
-  {
-    "title": "ZEE Kutumba Awards 2026",
-    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_ZEE-Kutumb_1774197824.jpg",
-    "year": "2026",
-    "episodes": [
-      {
-        "title": "Full Event",
-        "videoUrl": "https://s2.videoapne.to/hls/,bdohx66i7bboxuzvta2p4dimtvdxmht5whvwsb25owoppe2xgjlulwzmxypq,.urlset/master.m3u8",
-        "imageUrl": "https://s2.videoapne.to/i/01/00024/pms6c185i1wu.jpg"
       }
     ]
   },
