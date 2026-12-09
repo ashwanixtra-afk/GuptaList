@@ -1,5 +1,27 @@
 [
   {
+    "title": "Pitch To Get Rich Season 2",
+    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Pitch-To-G_1796845915.jpg",
+    "year": "2026",
+    "episodes": [
+      {
+        "title": "Episode 1",
+        "videoUrl": "https://cdn.justfingram.com/3c5b92cca4967bc21eae0453e10857f8.mp4?stream=true&t=0292b52e8b53f44f",
+        "imageUrl": "https://cdn.justfingram.com/952d99c825.jpg?stream=true"
+      },
+      {
+        "title": "Episode 2",
+        "videoUrl": "https://cdn.justfingram.com/cc5064354d9f83c88ea6c984fb41ad59.mp4?stream=true&t=78e9471aa87e2144",
+        "imageUrl": "https://cdn.justfingram.com/fdd5aa671a.jpg?stream=true"
+      },
+      {
+        "title": "Episode 3",
+        "videoUrl": "https://cdn.justfingram.com/6b74d4ff6a52d372604a17478f987202.mp4?stream=true&t=cda54e340eed44fd",
+        "imageUrl": "https://cdn.justfingram.com/78f9c9bb01.jpg?stream=true"
+      }
+    ]
+  },
+  {
     "title": "O Saathi Re",
     "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_O-Saathi-R_1796408392.jpg",
     "year": "2026",
@@ -527,53 +549,6 @@
     ]
   },
   {
-    "title": "Dhindora Season 2",
-    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Dhindora-S_1795197283.jpg",
-    "year": "2026",
-    "episodes": [
-      {
-        "title": "Episode 1",
-        "videoUrl": "https://cdn.justfingram.com/9ffbf9cfc5d7e475163281242fab0887.mp4?stream=true&t=8c08a94006dcf434",
-        "imageUrl": "https://cdn.justfingram.com/090718f5d8.jpg?stream=true"
-      },
-      {
-        "title": "Episode 2",
-        "videoUrl": "https://cdn.justfingram.com/ee7b70a8d8e91570e82d990304205a6e.mp4?stream=true&t=124b280835cd5687",
-        "imageUrl": "https://cdn.justfingram.com/3618aeb5eb.jpg?stream=true"
-      },
-      {
-        "title": "Episode 3",
-        "videoUrl": "https://cdn.justfingram.com/0d400f24a3d87f45f3ea24a953940a8a.mp4?stream=true&t=f569961b0de32437",
-        "imageUrl": "https://cdn.justfingram.com/290237f2dd.jpg?stream=true"
-      },
-      {
-        "title": "Episode 4",
-        "videoUrl": "https://cdn.justfingram.com/f5c40964714d1a2f3e3edbd880e3e47e.mp4?stream=true&t=a364ca9297bb2635",
-        "imageUrl": "https://cdn.justfingram.com/a3394afb0d.jpg?stream=true"
-      },
-      {
-        "title": "Episode 5",
-        "videoUrl": "https://cdn.justfingram.com/6eb0920ca6742b89cf920cf653e16874.mp4?stream=true&t=ffbca4f885a938ee",
-        "imageUrl": "https://cdn.justfingram.com/4b16514293.jpg?stream=true"
-      },
-      {
-        "title": "Episode 6",
-        "videoUrl": "https://cdn.justfingram.com/2a136078860bc65bac986b39f88f3577.mp4?stream=true&t=edd454fd26769306",
-        "imageUrl": "https://cdn.justfingram.com/f73e6777fc.jpg?stream=true"
-      },
-      {
-        "title": "Episode 7",
-        "videoUrl": "https://cdn.justfingram.com/f937aa94af062ab2e80bc85005612ea2.mp4?stream=true&t=ebd7b9c4638b6556",
-        "imageUrl": "https://cdn.justfingram.com/b690c3be87.jpg?stream=true"
-      },
-      {
-        "title": "Episode 8",
-        "videoUrl": "https://cdn.justfingram.com/6f399e66ddd64d3cb4b33ba7d080a4e3.mp4?stream=true&t=7735e256dacff324",
-        "imageUrl": "https://cdn.justfingram.com/756e1dd90c.jpg?stream=true"
-      }
-    ]
-  },
-  {
     "title": "Indian Game Show Season 2",
     "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Indian-Gam_1787588955.jpg",
     "year": "2026",
@@ -918,6 +893,53 @@
         "title": "Full Event",
         "videoUrl": "https://s2.videoapne.to/hls/,bdohx66i7bboxuzvta2p4dimtvdxmht5whvwsb25owoppe2xgjlulwzmxypq,.urlset/master.m3u8",
         "imageUrl": "https://s2.videoapne.to/i/01/00024/pms6c185i1wu.jpg"
+      }
+    ]
+  },
+  {
+    "title": "Dhindora Season 2",
+    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Dhindora-S_1795197283.jpg",
+    "year": "2026",
+    "episodes": [
+      {
+        "title": "Episode 1",
+        "videoUrl": "https://cdn.justfingram.com/9ffbf9cfc5d7e475163281242fab0887.mp4?stream=true&t=8c08a94006dcf434",
+        "imageUrl": "https://cdn.justfingram.com/090718f5d8.jpg?stream=true"
+      },
+      {
+        "title": "Episode 2",
+        "videoUrl": "https://cdn.justfingram.com/ee7b70a8d8e91570e82d990304205a6e.mp4?stream=true&t=124b280835cd5687",
+        "imageUrl": "https://cdn.justfingram.com/3618aeb5eb.jpg?stream=true"
+      },
+      {
+        "title": "Episode 3",
+        "videoUrl": "https://cdn.justfingram.com/0d400f24a3d87f45f3ea24a953940a8a.mp4?stream=true&t=f569961b0de32437",
+        "imageUrl": "https://cdn.justfingram.com/290237f2dd.jpg?stream=true"
+      },
+      {
+        "title": "Episode 4",
+        "videoUrl": "https://cdn.justfingram.com/f5c40964714d1a2f3e3edbd880e3e47e.mp4?stream=true&t=a364ca9297bb2635",
+        "imageUrl": "https://cdn.justfingram.com/a3394afb0d.jpg?stream=true"
+      },
+      {
+        "title": "Episode 5",
+        "videoUrl": "https://cdn.justfingram.com/6eb0920ca6742b89cf920cf653e16874.mp4?stream=true&t=ffbca4f885a938ee",
+        "imageUrl": "https://cdn.justfingram.com/4b16514293.jpg?stream=true"
+      },
+      {
+        "title": "Episode 6",
+        "videoUrl": "https://cdn.justfingram.com/2a136078860bc65bac986b39f88f3577.mp4?stream=true&t=edd454fd26769306",
+        "imageUrl": "https://cdn.justfingram.com/f73e6777fc.jpg?stream=true"
+      },
+      {
+        "title": "Episode 7",
+        "videoUrl": "https://cdn.justfingram.com/f937aa94af062ab2e80bc85005612ea2.mp4?stream=true&t=ebd7b9c4638b6556",
+        "imageUrl": "https://cdn.justfingram.com/b690c3be87.jpg?stream=true"
+      },
+      {
+        "title": "Episode 8",
+        "videoUrl": "https://cdn.justfingram.com/6f399e66ddd64d3cb4b33ba7d080a4e3.mp4?stream=true&t=7735e256dacff324",
+        "imageUrl": "https://cdn.justfingram.com/756e1dd90c.jpg?stream=true"
       }
     ]
   },
