@@ -1,5 +1,72 @@
 [
   {
+    "title": "Campus Beats Season 8",
+    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Campus-Bea_1797008335.jpg",
+    "year": "2026",
+    "episodes": [
+      {
+        "title": "Episode 4",
+        "videoUrl": "https://cdn.justfingram.com/e5fb2227594631a0af9226c52546aa34.mp4?stream=true&t=0dfbb7c5aec4b971",
+        "imageUrl": "https://cdn.justfingram.com/f65541062c.jpg?stream=true"
+      },
+      {
+        "title": "Episode 5",
+        "videoUrl": "https://cdn.justfingram.com/b8a41db9b8886cb5367824a19bd07aee.mp4?stream=true&t=d6895701bcdbc142",
+        "imageUrl": "https://cdn.justfingram.com/864ae0cf67.jpg?stream=true"
+      },
+      {
+        "title": "Episode 6",
+        "videoUrl": "https://cdn.justfingram.com/10950c6d2d20d0409734ba474656465a.mp4?stream=true&t=bbce07b6b598591b",
+        "imageUrl": "https://cdn.justfingram.com/2467e055a8.jpg?stream=true"
+      },
+      {
+        "title": "Episode 7",
+        "videoUrl": "https://cdn.justfingram.com/492fa2b718b4ccd9be590798c709c107.mp4?stream=true&t=58c8a8c94958c2dc",
+        "imageUrl": "https://cdn.justfingram.com/4a9eccaa74.jpg?stream=true"
+      },
+      {
+        "title": "Episode 8",
+        "videoUrl": "https://cdn.justfingram.com/1185db10b1c010945ab48c4f7819e276.mp4?stream=true&t=cbaca0ac2f9f448a",
+        "imageUrl": "https://cdn.justfingram.com/c4f45663d1.jpg?stream=true"
+      },
+      {
+        "title": "Episode 9",
+        "videoUrl": "https://cdn.justfingram.com/c808b0bbebee2f3aa149fa7d1a0a8f88.mp4?stream=true&t=362f2a33985f9488",
+        "imageUrl": "https://cdn.justfingram.com/64236ab7d5.jpg?stream=true"
+      },
+      {
+        "title": "Episode 10",
+        "videoUrl": "https://cdn.justfingram.com/bfd2d5d2a4e804d8385a7ad356d65bb6.mp4?stream=true&t=279f519bcaf0d138",
+        "imageUrl": "https://cdn.justfingram.com/ae057c01ec.jpg?stream=true"
+      },
+      {
+        "title": "Episode 11",
+        "videoUrl": "https://cdn.justfingram.com/f75a21e0a572ab3a1988127bcfd4004b.mp4?stream=true&t=3f5731088fc810ad",
+        "imageUrl": "https://cdn.justfingram.com/bff382a409.jpg?stream=true"
+      },
+      {
+        "title": "Episode 12",
+        "videoUrl": "https://cdn.justfingram.com/999f4b668ffdb265eaa94373d7dd20e9.mp4?stream=true&t=235e0d95b6e987ea",
+        "imageUrl": "https://cdn.justfingram.com/a254c1e7c7.jpg?stream=true"
+      },
+      {
+        "title": "Episode 13",
+        "videoUrl": "https://cdn.justfingram.com/335c8b1ce101073dd753e3bd5bebbad7.mp4?stream=true&t=025ed718a26c9658",
+        "imageUrl": "https://cdn.justfingram.com/50903763cf.jpg?stream=true"
+      },
+      {
+        "title": "Episode 14",
+        "videoUrl": "https://cdn.justfingram.com/3e7ccacf8b88f4b00464274922538fd0.mp4?stream=true&t=94963328017d243c",
+        "imageUrl": "https://cdn.justfingram.com/7677a49c58.jpg?stream=true"
+      },
+      {
+        "title": "Episode 15",
+        "videoUrl": "https://cdn.justfingram.com/3b074cf6dfde8571f1bfb6b73d202366.mp4?stream=true&t=1a0370604f65e883",
+        "imageUrl": "https://cdn.justfingram.com/6c67c37df7.jpg?stream=true"
+      }
+    ]
+  },
+  {
     "title": "Pitch To Get Rich Season 2",
     "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Pitch-To-G_1796845915.jpg",
     "year": "2026",
@@ -457,108 +524,6 @@
     ]
   },
   {
-    "title": "Teen Tigada",
-    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Teen-Tigad_1795197613.jpg",
-    "year": "2026",
-    "episodes": [
-      {
-        "title": "Episode 1",
-        "videoUrl": "https://cdn.justfingram.com/0093bdc4dc6cfeed5d6f853e63071bd5.mp4?stream=true&t=f88765590fa0b0d0",
-        "imageUrl": "https://cdn.justfingram.com/5c77522518.jpg?stream=true"
-      },
-      {
-        "title": "Episode 2",
-        "videoUrl": "https://cdn.justfingram.com/9096b7767e6f11d69d0eaf22ac38bf4a.mp4?stream=true&t=868dc7f45719db6c",
-        "imageUrl": "https://cdn.justfingram.com/1b09031a9f.jpg?stream=true"
-      },
-      {
-        "title": "Episode 3",
-        "videoUrl": "https://cdn.justfingram.com/2f2dc0a75f8bd7a721d4626bd7a9d424.mp4?stream=true&t=123a0985a2d23cb2",
-        "imageUrl": "https://cdn.justfingram.com/8d9d931895.jpg?stream=true"
-      },
-      {
-        "title": "Episode 4",
-        "videoUrl": "https://cdn.justfingram.com/bc6dfc07286e88075952c6b08db4abf8.mp4?stream=true&t=ec9b27872b947269",
-        "imageUrl": "https://cdn.justfingram.com/db5514d202.jpg?stream=true"
-      },
-      {
-        "title": "Episode 5",
-        "videoUrl": "https://cdn.justfingram.com/509d9303ce7608529ec68d4c404187be.mp4?stream=true&t=959b2dfdf487410e",
-        "imageUrl": "https://cdn.justfingram.com/4b5744e906.jpg?stream=true"
-      },
-      {
-        "title": "Episode 6",
-        "videoUrl": "https://cdn.justfingram.com/17407e22e41a7c226551e7cb00868798.mp4?stream=true&t=015bf29562c3581a",
-        "imageUrl": "https://cdn.justfingram.com/fd6d69441e.jpg?stream=true"
-      },
-      {
-        "title": "Episode 7",
-        "videoUrl": "https://cdn.justfingram.com/9f163a4815e0549e47e12d44b580dc22.mp4?stream=true&t=45860f821c386773",
-        "imageUrl": "https://cdn.justfingram.com/1fdbea2648.jpg?stream=true"
-      },
-      {
-        "title": "Episode 8",
-        "videoUrl": "https://cdn.justfingram.com/d2bdba65068144a8226bb4d76ef5bc64.mp4?stream=true&t=f1e12e81141aa1db",
-        "imageUrl": "https://cdn.justfingram.com/37b2e83364.jpg?stream=true"
-      },
-      {
-        "title": "Episode 9",
-        "videoUrl": "https://cdn.justfingram.com/2329ea52f69762ad50d517f38bcb3e85.mp4?stream=true&t=b5b326b574a17267",
-        "imageUrl": "https://cdn.justfingram.com/5e8c211e0e.jpg?stream=true"
-      },
-      {
-        "title": "Episode 10",
-        "videoUrl": "https://cdn.justfingram.com/15a265c37b81b44b567a8ebdec80a89e.mp4?stream=true&t=c5e157639dcff963",
-        "imageUrl": "https://cdn.justfingram.com/7f63b9ec47.jpg?stream=true"
-      },
-      {
-        "title": "Episode 11",
-        "videoUrl": "https://cdn.justfingram.com/d68f15c47bff8456eb958d86e301ad95.mp4?stream=true&t=35dc232af09359ca",
-        "imageUrl": "https://cdn.justfingram.com/d60a4e6dbf.jpg?stream=true"
-      },
-      {
-        "title": "Episode 12",
-        "videoUrl": "https://cdn.justfingram.com/22534965c674fe271b91d6dad40c0596.mp4?stream=true&t=ab2ce06a3150a9e5",
-        "imageUrl": "https://cdn.justfingram.com/aa415f888d.jpg?stream=true"
-      },
-      {
-        "title": "Episode 13",
-        "videoUrl": "https://cdn.justfingram.com/5448504f5adce50414c61df2291795fd.mp4?stream=true&t=efc789eded8f4eb1",
-        "imageUrl": "https://cdn.justfingram.com/3f66e872f6.jpg?stream=true"
-      },
-      {
-        "title": "Episode 14",
-        "videoUrl": "https://cdn.justfingram.com/6d8a8a5edb90fa6181a2bf22a3db77f5.mp4?stream=true&t=765242bdc069c5f7",
-        "imageUrl": "https://cdn.justfingram.com/54c5ba1401.jpg?stream=true"
-      },
-      {
-        "title": "Episode 15",
-        "videoUrl": "https://cdn.justfingram.com/271d1e3c37cde7a7e3b9931f964dfa4f.mp4?stream=true&t=2fe035222e0eadf7",
-        "imageUrl": "https://cdn.justfingram.com/2c291b54ba.jpg?stream=true"
-      },
-      {
-        "title": "Episode 16",
-        "videoUrl": "https://cdn.justfingram.com/b765357fe8ace4ae781277b48dbd53cb.mp4?stream=true&t=e5f0585adb1e4043",
-        "imageUrl": "https://cdn.justfingram.com/299bc1f0cf.jpg?stream=true"
-      },
-      {
-        "title": "Episode 17",
-        "videoUrl": "https://cdn.justfingram.com/58215f5c9477efe5256a953fdb79ec11.mp4?stream=true&t=249a5f7906b5b3a4",
-        "imageUrl": "https://cdn.justfingram.com/b3c22dadbd.jpg?stream=true"
-      },
-      {
-        "title": "Episode 18",
-        "videoUrl": "https://cdn.justfingram.com/0b3174c31decf71c7f1c09a9f6fab1e4.mp4?stream=true&t=a7959630cc0e3c63",
-        "imageUrl": "https://cdn.justfingram.com/db52895cba.jpg?stream=true"
-      },
-      {
-        "title": "Episode 19",
-        "videoUrl": "https://cdn.justfingram.com/b6af3615e7c3667d8d247b3a18caded1.mp4?stream=true&t=4ed6b14eea3247a7",
-        "imageUrl": "https://cdn.justfingram.com/d43b641cec.jpg?stream=true"
-      }
-    ]
-  },
-  {
     "title": "Indian Game Show Season 2",
     "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Indian-Gam_1787588955.jpg",
     "year": "2026",
@@ -843,6 +808,120 @@
     ]
   },
   {
+    "title": "Teen Tigada",
+    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Teen-Tigad_1795197613.jpg",
+    "year": "2026",
+    "episodes": [
+      {
+        "title": "Episode 1",
+        "videoUrl": "https://cdn.justfingram.com/0093bdc4dc6cfeed5d6f853e63071bd5.mp4?stream=true&t=f88765590fa0b0d0",
+        "imageUrl": "https://cdn.justfingram.com/5c77522518.jpg?stream=true"
+      },
+      {
+        "title": "Episode 2",
+        "videoUrl": "https://cdn.justfingram.com/9096b7767e6f11d69d0eaf22ac38bf4a.mp4?stream=true&t=868dc7f45719db6c",
+        "imageUrl": "https://cdn.justfingram.com/1b09031a9f.jpg?stream=true"
+      },
+      {
+        "title": "Episode 3",
+        "videoUrl": "https://cdn.justfingram.com/2f2dc0a75f8bd7a721d4626bd7a9d424.mp4?stream=true&t=123a0985a2d23cb2",
+        "imageUrl": "https://cdn.justfingram.com/8d9d931895.jpg?stream=true"
+      },
+      {
+        "title": "Episode 4",
+        "videoUrl": "https://cdn.justfingram.com/bc6dfc07286e88075952c6b08db4abf8.mp4?stream=true&t=ec9b27872b947269",
+        "imageUrl": "https://cdn.justfingram.com/db5514d202.jpg?stream=true"
+      },
+      {
+        "title": "Episode 5",
+        "videoUrl": "https://cdn.justfingram.com/509d9303ce7608529ec68d4c404187be.mp4?stream=true&t=959b2dfdf487410e",
+        "imageUrl": "https://cdn.justfingram.com/4b5744e906.jpg?stream=true"
+      },
+      {
+        "title": "Episode 6",
+        "videoUrl": "https://cdn.justfingram.com/17407e22e41a7c226551e7cb00868798.mp4?stream=true&t=015bf29562c3581a",
+        "imageUrl": "https://cdn.justfingram.com/fd6d69441e.jpg?stream=true"
+      },
+      {
+        "title": "Episode 7",
+        "videoUrl": "https://cdn.justfingram.com/9f163a4815e0549e47e12d44b580dc22.mp4?stream=true&t=45860f821c386773",
+        "imageUrl": "https://cdn.justfingram.com/1fdbea2648.jpg?stream=true"
+      },
+      {
+        "title": "Episode 8",
+        "videoUrl": "https://cdn.justfingram.com/d2bdba65068144a8226bb4d76ef5bc64.mp4?stream=true&t=f1e12e81141aa1db",
+        "imageUrl": "https://cdn.justfingram.com/37b2e83364.jpg?stream=true"
+      },
+      {
+        "title": "Episode 9",
+        "videoUrl": "https://cdn.justfingram.com/2329ea52f69762ad50d517f38bcb3e85.mp4?stream=true&t=b5b326b574a17267",
+        "imageUrl": "https://cdn.justfingram.com/5e8c211e0e.jpg?stream=true"
+      },
+      {
+        "title": "Episode 10",
+        "videoUrl": "https://cdn.justfingram.com/15a265c37b81b44b567a8ebdec80a89e.mp4?stream=true&t=c5e157639dcff963",
+        "imageUrl": "https://cdn.justfingram.com/7f63b9ec47.jpg?stream=true"
+      },
+      {
+        "title": "Episode 11",
+        "videoUrl": "https://cdn.justfingram.com/d68f15c47bff8456eb958d86e301ad95.mp4?stream=true&t=35dc232af09359ca",
+        "imageUrl": "https://cdn.justfingram.com/d60a4e6dbf.jpg?stream=true"
+      },
+      {
+        "title": "Episode 12",
+        "videoUrl": "https://cdn.justfingram.com/22534965c674fe271b91d6dad40c0596.mp4?stream=true&t=ab2ce06a3150a9e5",
+        "imageUrl": "https://cdn.justfingram.com/aa415f888d.jpg?stream=true"
+      },
+      {
+        "title": "Episode 13",
+        "videoUrl": "https://cdn.justfingram.com/5448504f5adce50414c61df2291795fd.mp4?stream=true&t=efc789eded8f4eb1",
+        "imageUrl": "https://cdn.justfingram.com/3f66e872f6.jpg?stream=true"
+      },
+      {
+        "title": "Episode 14",
+        "videoUrl": "https://cdn.justfingram.com/6d8a8a5edb90fa6181a2bf22a3db77f5.mp4?stream=true&t=765242bdc069c5f7",
+        "imageUrl": "https://cdn.justfingram.com/54c5ba1401.jpg?stream=true"
+      },
+      {
+        "title": "Episode 15",
+        "videoUrl": "https://cdn.justfingram.com/271d1e3c37cde7a7e3b9931f964dfa4f.mp4?stream=true&t=2fe035222e0eadf7",
+        "imageUrl": "https://cdn.justfingram.com/2c291b54ba.jpg?stream=true"
+      },
+      {
+        "title": "Episode 16",
+        "videoUrl": "https://cdn.justfingram.com/b765357fe8ace4ae781277b48dbd53cb.mp4?stream=true&t=e5f0585adb1e4043",
+        "imageUrl": "https://cdn.justfingram.com/299bc1f0cf.jpg?stream=true"
+      },
+      {
+        "title": "Episode 17",
+        "videoUrl": "https://cdn.justfingram.com/58215f5c9477efe5256a953fdb79ec11.mp4?stream=true&t=249a5f7906b5b3a4",
+        "imageUrl": "https://cdn.justfingram.com/b3c22dadbd.jpg?stream=true"
+      },
+      {
+        "title": "Episode 18",
+        "videoUrl": "https://cdn.justfingram.com/0b3174c31decf71c7f1c09a9f6fab1e4.mp4?stream=true&t=a7959630cc0e3c63",
+        "imageUrl": "https://cdn.justfingram.com/db52895cba.jpg?stream=true"
+      },
+      {
+        "title": "Episode 19",
+        "videoUrl": "https://cdn.justfingram.com/b6af3615e7c3667d8d247b3a18caded1.mp4?stream=true&t=4ed6b14eea3247a7",
+        "imageUrl": "https://cdn.justfingram.com/d43b641cec.jpg?stream=true"
+      }
+    ]
+  },
+  {
+    "title": "ZEE Kutumba Awards 2026",
+    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_ZEE-Kutumb_1774197824.jpg",
+    "year": "2026",
+    "episodes": [
+      {
+        "title": "Full Event",
+        "videoUrl": "https://s2.videoapne.to/hls/,bdohx66i7bboxuzvta2p4dimtvdxmht5whvwsb25owoppe2xgjlulwzmxypq,.urlset/master.m3u8",
+        "imageUrl": "https://s2.videoapne.to/i/01/00024/pms6c185i1wu.jpg"
+      }
+    ]
+  },
+  {
     "title": "The Great Indian Kapil Show Season 5",
     "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_The-Great-_1790444162.jpg",
     "year": "2026",
@@ -901,18 +980,6 @@
         "title": "Episode 11",
         "videoUrl": "https://cdn.justfingram.com/38262e4032b3ad062f395456a01de310.mp4?stream=true&t=8aa070b493e4dc57",
         "imageUrl": "https://cdn.justfingram.com/7c5d17dbe7.jpg?stream=true"
-      }
-    ]
-  },
-  {
-    "title": "ZEE Kutumba Awards 2026",
-    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_ZEE-Kutumb_1774197824.jpg",
-    "year": "2026",
-    "episodes": [
-      {
-        "title": "Full Event",
-        "videoUrl": "https://s2.videoapne.to/hls/,bdohx66i7bboxuzvta2p4dimtvdxmht5whvwsb25owoppe2xgjlulwzmxypq,.urlset/master.m3u8",
-        "imageUrl": "https://s2.videoapne.to/i/01/00024/pms6c185i1wu.jpg"
       }
     ]
   },
