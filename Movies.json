@@ -1,5 +1,65 @@
 [
   {
+    "title": "Haal",
+    "streamUrl": "https://cdn.justfingram.com/24c6168224ec64de44a8ac840412fdb1.mp4?stream=true&t=d276b6c2e2d78c2c",
+    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Haal_1797992286.jpg"
+  },
+  {
+    "title": "Pluto",
+    "streamUrl": "https://cdn.justfingram.com/6fdacf3b5d7c16345ef008d3a30d03a6.mp4?stream=true&t=a5d84ab1c127be05",
+    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Pluto_1797991749.jpg"
+  },
+  {
+    "title": "Tu Hai Meri Kiran",
+    "streamUrl": "https://cdn.justfingram.com/ec4f654e71b144484570c8c40ef8a44d.mp4?stream=true&t=7df240f15533054e",
+    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Tu-Hai-Mer_1792893200.jpg"
+  },
+  {
+    "title": "Takkar",
+    "streamUrl": "https://cdn.justfingram.com/238f47614b61b98885bfe9a70c8fe412.mp4?stream=true&t=903e69ab2dd1ce07",
+    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Takkar_1686761082.jpeg"
+  },
+  {
+    "title": "Love Lottery",
+    "streamUrl": "https://cdn.justfingram.com/82179a2e21d88b3c4ac516877b696c18.mp4?stream=true&t=c228ebfa3641c06b",
+    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Love-Lotte_1790444692.jpg"
+  },
+  {
+    "title": "Killer",
+    "streamUrl": "https://cdn.justfingram.com/bb1be7501fa1c75554aa731b27d34b4a.mp4?stream=true&t=ca25cb3acd74c88e",
+    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Killer_1797658043.png"
+  },
+  {
+    "title": "Ishqnama",
+    "streamUrl": "https://cdn.justfingram.com/ed3b57560f4b32afcb8942aefafc43b9.mp4?stream=true&t=9bc643996e93eddb",
+    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Ishqnama-(_1785256229.jpg"
+  },
+  {
+    "title": "Melcow Pondicherry",
+    "streamUrl": "https://cdn.justfingram.com/dd9cac3f6c4bb7bb39978335133a48d7.mp4?stream=true&t=4f2ce2da12701de7",
+    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Melcow-Pon_1797556600.jpg"
+  },
+  {
+    "title": "Udta Teer",
+    "streamUrl": "https://cdn.justfingram.com/cf31946b0250747988834cacf54eafaf.mp4?stream=true&t=3ad8e57d160c2771",
+    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Udta-Teer-_1792758740.jpg"
+  },
+  {
+    "title": "OM Operation Mole",
+    "streamUrl": "https://cdn.justfingram.com/e619e296401adc53bae3b9ee8821cc93.mp4?stream=true&t=aa9dd96f13f835c7",
+    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_OM-Operati_1795306548.jpg"
+  },
+  {
+    "title": "Chor Nikal Ke Bhaga 2",
+    "streamUrl": "https://cdn.justfingram.com/ab54093ad58fe9eb2dce862201800d29.mp4?stream=true&t=cebf6bc7a451a01b",
+    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Chor-Nikal_1797523886.jpg"
+  },
+  {
+    "title": "ENE Repeat",
+    "streamUrl": "https://cdn.justfingram.com/324e2946bd60602833fc165ba223edd7.mp4?stream=true&t=07033441177310ad",
+    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_ENE-Repeat_1797471019.jpg"
+  },
+  {
     "title": "Citizen Vigilante (HD)",
     "streamUrl": "https://prx-de-w-3.vmptp.online/hls2/01/03176/6ct32ix37lor_,n,l,.urlset/master.m3u8?t=hKKCbIiZCDIcLVYiFfwiSs5XqO72fuNw7aMGpnYA6MY=&s=1798001251&e=43200&v=&srv=transit-up-1164-r&i=0.4&sp=0&asn=6167",
     "imageUrl": "https://image.tmdb.org/t/p/w185/6LmJD3Wohe0g4U62wgi7RyJqfE4.jpg"
@@ -13,51 +73,6 @@
     "title": "Pluto (HD)",
     "streamUrl": "https://prx-de-w-3.vmptp.online/hls2/01/03176/dsbudseec33w_n/master.m3u8?t=LCWhIjKs-2T0eQfLWA2oCWFGP9LM4hMh2QSJfo4a32M=&s=1798001252&e=43200&v=&srv=res-v3i-s4&i=0.4&sp=0&asn=6167",
     "imageUrl": "https://image.tmdb.org/t/p/w185/pPxsw4KnZbsklyHUCTKSCHKaC8F.jpg"
-  },
-  {
-    "title": "Takkar",
-    "streamUrl": "https://cdn.justfingram.com/238f47614b61b98885bfe9a70c8fe412.mp4?stream=true&t=9861716b6d2f6db7",
-    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Takkar_1686761082.jpeg"
-  },
-  {
-    "title": "Love Lottery",
-    "streamUrl": "https://cdn.justfingram.com/82179a2e21d88b3c4ac516877b696c18.mp4?stream=true&t=aa8a3d13654d520e",
-    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Love-Lotte_1790444692.jpg"
-  },
-  {
-    "title": "Killer",
-    "streamUrl": "https://cdn.justfingram.com/bb1be7501fa1c75554aa731b27d34b4a.mp4?stream=true&t=b7259a548218ff99",
-    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Killer_1797658043.png"
-  },
-  {
-    "title": "Ishqnama",
-    "streamUrl": "https://cdn.justfingram.com/ed3b57560f4b32afcb8942aefafc43b9.mp4?stream=true&t=aa8654e696e85130",
-    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Ishqnama-(_1785256229.jpg"
-  },
-  {
-    "title": "Melcow Pondicherry",
-    "streamUrl": "https://cdn.justfingram.com/dd9cac3f6c4bb7bb39978335133a48d7.mp4?stream=true&t=fca769e00c26e498",
-    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Melcow-Pon_1797556600.jpg"
-  },
-  {
-    "title": "Udta Teer",
-    "streamUrl": "https://cdn.justfingram.com/cf31946b0250747988834cacf54eafaf.mp4?stream=true&t=06730d69485a9955",
-    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Udta-Teer-_1792758740.jpg"
-  },
-  {
-    "title": "OM Operation Mole",
-    "streamUrl": "https://cdn.justfingram.com/e619e296401adc53bae3b9ee8821cc93.mp4?stream=true&t=1bdfdacb688236dd",
-    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_OM-Operati_1795306548.jpg"
-  },
-  {
-    "title": "Chor Nikal Ke Bhaga 2",
-    "streamUrl": "https://cdn.justfingram.com/ab54093ad58fe9eb2dce862201800d29.mp4?stream=true&t=9e72f0aa664ac5a7",
-    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_Chor-Nikal_1797523886.jpg"
-  },
-  {
-    "title": "ENE Repeat",
-    "streamUrl": "https://cdn.justfingram.com/324e2946bd60602833fc165ba223edd7.mp4?stream=true&t=dda5765ebd722e77",
-    "imageUrl": "https://github.com/ashwanixtra-afk/images/raw/main/movie_ENE-Repeat_1797471019.jpg"
   },
   {
     "title": "Ramayana: Rise of a Legend",
