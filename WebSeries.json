@@ -1,5 +1,47 @@
 [
   {
+    "title": "Octopus",
+    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Octopus_1798048747.jpg",
+    "year": "2026",
+    "episodes": [
+      {
+        "title": "Episode 1",
+        "videoUrl": "https://cdn.justfingram.com/1e366248f9f8a0c60b79bbeaee181eb0.mp4?stream=true&t=bf881c69d554cffa",
+        "imageUrl": "https://cdn.justfingram.com/1cfbd54a4d.jpg?stream=true"
+      },
+      {
+        "title": "Episode 2",
+        "videoUrl": "https://cdn.justfingram.com/2e5586931870701571d6fcdd1dc4ad01.mp4?stream=true&t=2235bc5c7040337a",
+        "imageUrl": "https://cdn.justfingram.com/61a6a457e9.jpg?stream=true"
+      },
+      {
+        "title": "Episode 3",
+        "videoUrl": "https://cdn.justfingram.com/36743da2bca7f373c40cdd4e9f5b41ef.mp4?stream=true&t=e992dad8151feb94",
+        "imageUrl": "https://cdn.justfingram.com/ea399efddd.jpg?stream=true"
+      },
+      {
+        "title": "Episode 4",
+        "videoUrl": "https://cdn.justfingram.com/59c472fd5ed04ffffac435f0e1959502.mp4?stream=true&t=7d3d41c1101b020f",
+        "imageUrl": "https://cdn.justfingram.com/cc955c79f8.jpg?stream=true"
+      },
+      {
+        "title": "Episode 5",
+        "videoUrl": "https://cdn.justfingram.com/30d7f7d3c2b840e099a65d83e7aac4fa.mp4?stream=true&t=d0505e0608fe0cc0",
+        "imageUrl": "https://cdn.justfingram.com/0b25a6b082.jpg?stream=true"
+      },
+      {
+        "title": "Episode 6",
+        "videoUrl": "https://cdn.justfingram.com/282a746044ba17f105283310b543f85c.mp4?stream=true&t=aefaecf9889c203f",
+        "imageUrl": "https://cdn.justfingram.com/7d7edf7a0d.jpg?stream=true"
+      },
+      {
+        "title": "Episode 7",
+        "videoUrl": "https://cdn.justfingram.com/76067f9d838d1d2eef399c75576bf0a4.mp4?stream=true&t=9144ea86df951980",
+        "imageUrl": "https://cdn.justfingram.com/69928ef110.jpg?stream=true"
+      }
+    ]
+  },
+  {
     "title": "OT 8 Mrityulok",
     "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_OT-8-Mrity_1797616798.jpg",
     "year": "2026",
@@ -542,43 +584,6 @@
     ]
   },
   {
-    "title": "Melbourne Mates",
-    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Melbourne-_1796063257.jpg",
-    "year": "2026",
-    "episodes": [
-      {
-        "title": "Episode 1",
-        "videoUrl": "https://cdn.justfingram.com/acf226e166f461ac84b204fa93d95a1d.mp4?stream=true&t=f0aee84059942a2c",
-        "imageUrl": "https://cdn.justfingram.com/253078525a.jpg?stream=true"
-      },
-      {
-        "title": "Episode 2",
-        "videoUrl": "https://cdn.justfingram.com/8cfde74c6d30423b269e14fb3b33f625.mp4?stream=true&t=3b32c89522f83480",
-        "imageUrl": "https://cdn.justfingram.com/b260e62ae0.jpg?stream=true"
-      },
-      {
-        "title": "Episode 3",
-        "videoUrl": "https://cdn.justfingram.com/0095c0fa7eedae3120fecf6bfbea4b27.mp4?stream=true&t=e3cc319a2027a1b4",
-        "imageUrl": "https://cdn.justfingram.com/0bdda7015e.jpg?stream=true"
-      },
-      {
-        "title": "Episode 4",
-        "videoUrl": "https://cdn.justfingram.com/b181d3f225f6c3b961d8d6ebd82251f9.mp4?stream=true&t=36c7bbfabe72f6c2",
-        "imageUrl": "https://cdn.justfingram.com/22132c53ed.jpg?stream=true"
-      },
-      {
-        "title": "Episode 5",
-        "videoUrl": "https://cdn.justfingram.com/7acc7e8b0bc54c96f34749f42df825ee.mp4?stream=true&t=8a8f1d439330bc25",
-        "imageUrl": "https://cdn.justfingram.com/cf8231493a.jpg?stream=true"
-      },
-      {
-        "title": "Episode 6",
-        "videoUrl": "https://cdn.justfingram.com/3e903e7c41085ee5b8fa28b54daf2a69.mp4?stream=true&t=3e577832a4c375ac",
-        "imageUrl": "https://cdn.justfingram.com/9bbd3f3751.jpg?stream=true"
-      }
-    ]
-  },
-  {
     "title": "Koffee With Karan Season 9",
     "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Koffee-Wit_1791896980.jpg",
     "year": "2026",
@@ -853,6 +858,43 @@
         "title": "Full Event",
         "videoUrl": "https://s2.videoapne.to/hls/,bdohx66i7bboxuzvta2p4dimtvdxmht5whvwsb25owoppe2xgjlulwzmxypq,.urlset/master.m3u8",
         "imageUrl": "https://s2.videoapne.to/i/01/00024/pms6c185i1wu.jpg"
+      }
+    ]
+  },
+  {
+    "title": "Melbourne Mates",
+    "imageUrl": "https://raw.githubusercontent.com/ashwanixtra-afk/images/main/webseries/show_Melbourne-_1796063257.jpg",
+    "year": "2026",
+    "episodes": [
+      {
+        "title": "Episode 1",
+        "videoUrl": "https://cdn.justfingram.com/acf226e166f461ac84b204fa93d95a1d.mp4?stream=true&t=f0aee84059942a2c",
+        "imageUrl": "https://cdn.justfingram.com/253078525a.jpg?stream=true"
+      },
+      {
+        "title": "Episode 2",
+        "videoUrl": "https://cdn.justfingram.com/8cfde74c6d30423b269e14fb3b33f625.mp4?stream=true&t=3b32c89522f83480",
+        "imageUrl": "https://cdn.justfingram.com/b260e62ae0.jpg?stream=true"
+      },
+      {
+        "title": "Episode 3",
+        "videoUrl": "https://cdn.justfingram.com/0095c0fa7eedae3120fecf6bfbea4b27.mp4?stream=true&t=e3cc319a2027a1b4",
+        "imageUrl": "https://cdn.justfingram.com/0bdda7015e.jpg?stream=true"
+      },
+      {
+        "title": "Episode 4",
+        "videoUrl": "https://cdn.justfingram.com/b181d3f225f6c3b961d8d6ebd82251f9.mp4?stream=true&t=36c7bbfabe72f6c2",
+        "imageUrl": "https://cdn.justfingram.com/22132c53ed.jpg?stream=true"
+      },
+      {
+        "title": "Episode 5",
+        "videoUrl": "https://cdn.justfingram.com/7acc7e8b0bc54c96f34749f42df825ee.mp4?stream=true&t=8a8f1d439330bc25",
+        "imageUrl": "https://cdn.justfingram.com/cf8231493a.jpg?stream=true"
+      },
+      {
+        "title": "Episode 6",
+        "videoUrl": "https://cdn.justfingram.com/3e903e7c41085ee5b8fa28b54daf2a69.mp4?stream=true&t=3e577832a4c375ac",
+        "imageUrl": "https://cdn.justfingram.com/9bbd3f3751.jpg?stream=true"
       }
     ]
   },
